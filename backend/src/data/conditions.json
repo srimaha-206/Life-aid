@@ -1,0 +1,413 @@
+[
+  {
+    "id": "bleeding",
+    "name": "Bleeding & Hemorrhage",
+    "category": "Emergency",
+    "severity": "High",
+    "icon": "Droplet",
+    "shortDescription": "Cuts, deep lacerations, puncture wounds, and heavy arterial or venous bleeding.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "bleeding_rate",
+        "text": "How severe is the bleeding right now?",
+        "options": [
+          { "value": "minor", "label": "Minor oozing / small scrape or cut (stops with light pressure)" },
+          { "value": "moderate", "label": "Steady bleeding from a deep cut (soaks a small cloth)" },
+          { "value": "severe_spurting", "label": "Rapidly spurting, pulsing, or continuous heavy flow (soaking multiple pads rapidly)" }
+        ]
+      },
+      {
+        "id": "controlled_status",
+        "text": "Has direct pressure stopped or slowed the bleeding?",
+        "options": [
+          { "value": "controlled", "label": "Yes, bleeding has stopped or slowed significantly" },
+          { "value": "uncontrolled", "label": "No, blood continues to seep or gush through bandages" }
+        ]
+      },
+      {
+        "id": "associated_symptoms",
+        "text": "Are any of these systemic symptoms present?",
+        "options": [
+          { "value": "none", "label": "None – patient is fully alert and normal" },
+          { "value": "mild_pain", "label": "Localized pain and mild distress" },
+          { "value": "shock_signs", "label": "Dizziness, extreme pale/clammy skin, confusion, or faintness (signs of shock)" },
+          { "value": "foreign_object", "label": "An object (glass, knife, metal) is deeply embedded in the wound" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burns",
+    "name": "Burns & Scalds",
+    "category": "Emergency",
+    "severity": "High",
+    "icon": "Flame",
+    "shortDescription": "Thermal burns, hot liquid scalds, chemical burns, or electrical contact burns.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "burn_type_depth",
+        "text": "What does the burn look like?",
+        "options": [
+          { "value": "superficial", "label": "Redness, mild swelling, painful but dry (1st degree / sunburn-like)" },
+          { "value": "partial_thickness", "label": "Blistering, severe pain, moist/glossy red surface (2nd degree)" },
+          { "value": "full_thickness", "label": "Charred black, waxy white, leathery texture, or numb areas (3rd degree)" }
+        ]
+      },
+      {
+        "id": "burn_location_size",
+        "text": "Where is the burn located and how large is it?",
+        "options": [
+          { "value": "small_area", "label": "Small isolated patch (< 2 inches / smaller than patient's palm), on arm or leg" },
+          { "value": "moderate_area", "label": "Moderate patch on limbs or torso (2 to 3 hand sizes)" },
+          { "value": "critical_location", "label": "Involves face, neck, eyes, hands, feet, groin, major joints, or encircles a limb" },
+          { "value": "large_surface", "label": "Covers a large portion of the body (> 10% total body surface)" }
+        ]
+      },
+      {
+        "id": "burn_cause",
+        "text": "What caused the burn?",
+        "options": [
+          { "value": "hot_surface_liquid", "label": "Hot surface, steam, or hot liquid" },
+          { "value": "chemical", "label": "Chemical substance (acid, alkali, industrial cleaner)" },
+          { "value": "electrical", "label": "High-voltage electricity, lightning, or power outlet shock" },
+          { "value": "inhalation_smoke", "label": "Trapped in fire / inhaled smoke or hot fumes" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fractures",
+    "name": "Fractures & Musculoskeletal Trauma",
+    "category": "Emergency",
+    "severity": "Medium-High",
+    "icon": "Activity",
+    "shortDescription": "Suspected broken bones, severe sprains, joint dislocations, and trauma.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "bone_protrusion",
+        "text": "Is there any visible bone piercing through the skin?",
+        "options": [
+          { "value": "no_protrusion", "label": "No – skin is completely intact over the injury" },
+          { "value": "bone_pierced", "label": "Yes – bone is visibly sticking out or open wound exists over fracture site (Open/Compound fracture)" }
+        ]
+      },
+      {
+        "id": "deformity_mobility",
+        "text": "Is the injured limb visibly crooked, deformed, or unusable?",
+        "options": [
+          { "value": "mild_sprain", "label": "Minor swelling, can move joint with moderate discomfort" },
+          { "value": "moderate_inability", "label": "Severe swelling/bruising, completely unable to bear weight or move limb" },
+          { "value": "severe_deformity", "label": "Limb is at an abnormal unnatural angle, or joint is locked/dislocated" }
+        ]
+      },
+      {
+        "id": "neurovascular_signs",
+        "text": "Are the fingers or toes beyond the injury cold, blue, or numb?",
+        "options": [
+          { "value": "normal_circulation", "label": "No – fingers/toes are warm, normal color, and feel sensation" },
+          { "value": "impaired_circulation", "label": "Yes – fingers/toes are cold, pale/blue, tingling, or have no pulse" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fainting",
+    "name": "Fainting & Unconsciousness",
+    "category": "Emergency",
+    "severity": "High",
+    "icon": "UserX",
+    "shortDescription": "Sudden collapse, syncope, dizziness, or unresponsive patient.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "consciousness_status",
+        "text": "Is the person conscious right now?",
+        "options": [
+          { "value": "awake_alert", "label": "Yes – they fainted briefly (< 30 seconds) and are now awake and talking normally" },
+          { "value": "awake_confused", "label": "Yes – but they are dizzy, drowsy, confused, or disoriented" },
+          { "value": "unconscious_breathing", "label": "No – patient is UNCONSCIOUS but breathing normally" },
+          { "value": "unconscious_not_breathing", "label": "No – patient is UNCONSCIOUS and NOT breathing or only gasping" }
+        ]
+      },
+      {
+        "id": "preceding_event",
+        "text": "What happened right before or during the episode?",
+        "options": [
+          { "value": "prolonged_standing_heat", "label": "Stood up quickly, warm environment, skipped meal, or emotional distress" },
+          { "value": "chest_pain_palpitations", "label": "Complained of chest pain, shortness of breath, or pounding heart before falling" },
+          { "value": "head_injury_fall", "label": "Hit their head violently or fell from height" },
+          { "value": "seizure_jerking", "label": "Experienced body convulsions, jerking limbs, or tongue biting" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "breathing",
+    "name": "Breathing Difficulty",
+    "category": "Emergency",
+    "severity": "Critical",
+    "icon": "Wind",
+    "shortDescription": "Severe shortness of breath, asthma attacks, anaphylaxis, or choking.",
+    "estimatedTime": "45 sec assessment",
+    "questions": [
+      {
+        "id": "speech_ability",
+        "text": "Can the person speak full sentences?",
+        "options": [
+          { "value": "full_sentences", "label": "Yes – able to speak full sentences with slight breathlessness" },
+          { "value": "short_phrases", "label": "Can only speak in short phrases / pauses every few words to breathe" },
+          { "value": "cannot_speak", "label": "Cannot speak at all or only single words, struggling intensely for air" }
+        ]
+      },
+      {
+        "id": "breathing_sounds_signs",
+        "text": "What sounds or physical distress signs are visible?",
+        "options": [
+          { "value": "none_normal", "label": "No wheezing or gasping – slight breathlessness after exertion" },
+          { "value": "mild_wheeze", "label": "Mild wheezing, chest feels a bit tight" },
+          { "value": "stridor_gasping", "label": "Loud high-pitched crowing sound (stridor), chest retractions / sucking in ribs" },
+          { "value": "cyanosis_blue", "label": "Blue or gray discoloration around lips, gums, or fingertips" },
+          { "value": "choking_silent", "label": "Hands clutching neck, silent panic, unable to cough (Choking emergency)" }
+        ]
+      },
+      {
+        "id": "allergic_symptoms",
+        "text": "Are there signs of a severe allergic reaction (Anaphylaxis)?",
+        "options": [
+          { "value": "no_allergy", "label": "No allergy triggers or facial swelling" },
+          { "value": "mild_hives", "label": "Mild rash or itching without facial swelling" },
+          { "value": "severe_anaphylaxis", "label": "Swelling of tongue, lips, throat, hives, vomiting after food/insect sting" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "snake-bite",
+    "name": "Snake & Venomous Bites",
+    "category": "Emergency",
+    "severity": "Critical",
+    "icon": "ShieldAlert",
+    "shortDescription": "Suspected venomous snake bites, scorpion stings, and toxic envenomation.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "bite_appearance",
+        "text": "What marks are visible at the bite site?",
+        "options": [
+          { "value": "scratch_only", "label": "Minor scratch / single mark without distinct puncture holes" },
+          { "value": "distinct_fangs", "label": "One or two distinct puncture holes with localized bleeding and pain" },
+          { "value": "rapid_swelling", "label": "Puncture marks with rapidly spreading swelling, blistering, and severe pain" }
+        ]
+      },
+      {
+        "id": "systemic_neuro_signs",
+        "text": "Are any of these systemic neurotoxic or hemotoxic signs present?",
+        "options": [
+          { "value": "none_local_only", "label": "No systemic signs – pain is only at the bite area" },
+          { "value": "early_systemic", "label": "Nausea, sweating, dizziness, headache, or tingling sensation" },
+          { "value": "severe_neuro_bleeding", "label": "Drooping eyelids (ptosis), slurred speech, difficulty swallowing/breathing, or bleeding gums" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fever",
+    "name": "Fever & Temperature Spikes",
+    "category": "Minor Illness",
+    "severity": "Low-Medium",
+    "icon": "Thermometer",
+    "shortDescription": "Elevated body temperature, chills, viral infections, and heat illnesses.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "temperature_range",
+        "text": "What is the measured or estimated body temperature?",
+        "options": [
+          { "value": "mild_fever", "label": "Mild: 37.5°C - 38.3°C (99.5°F - 101.0°F)" },
+          { "value": "moderate_fever", "label": "Moderate: 38.4°C - 39.4°C (101.1°F - 103.0°F)" },
+          { "value": "high_fever", "label": "High / Critical: > 39.5°C (> 103.1°F) or unresponsive to paracetamol" }
+        ]
+      },
+      {
+        "id": "patient_age_group",
+        "text": "Who is the patient?",
+        "options": [
+          { "value": "infant_under_3m", "label": "Infant under 3 months of age" },
+          { "value": "child_3m_to_5y", "label": "Child between 3 months and 5 years" },
+          { "value": "older_child_adult", "label": "Older child, teenager, or adult" }
+        ]
+      },
+      {
+        "id": "critical_fever_signs",
+        "text": "Are any of these dangerous 'red flag' symptoms present?",
+        "options": [
+          { "value": "none", "label": "None – patient is drinking fluids and alert" },
+          { "value": "mild_fatigue", "label": "Body aches, mild headache, general fatigue" },
+          { "value": "stiff_neck_rash", "label": "Stiff neck, light sensitivity (photophobia), or purple non-blanching rash (Meningitis signs)" },
+          { "value": "convulsion_delirium", "label": "Febrile seizure, confusion, hallucinations, or severe lethargy / cannot wake up" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cough",
+    "name": "Cough & Respiratory Irritation",
+    "category": "Minor Illness",
+    "severity": "Low-Medium",
+    "icon": "MessageSquare",
+    "shortDescription": "Dry cough, productive phlegm, seasonal bronchitis, or persistent chest irritation.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "cough_nature",
+        "text": "What type of cough is present and what is being coughed up?",
+        "options": [
+          { "value": "dry_tickly", "label": "Dry, tickly, or hacking cough with clear or no mucus" },
+          { "value": "productive_phlegm", "label": "Chesty cough with yellow or green phlegm" },
+          { "value": "blood_in_phlegm", "label": "Coughing up rust-colored sputum or bright red blood (Hemoptysis)" },
+          { "value": "barking_stridor", "label": "Seal-like barking cough with high-pitched wheeze when breathing in (Croup-like)" }
+        ]
+      },
+      {
+        "id": "cough_duration",
+        "text": "How long has the cough been ongoing?",
+        "options": [
+          { "value": "under_1_week", "label": "Less than 1 week (recent cold or viral infection)" },
+          { "value": "one_to_three_weeks", "label": "1 to 3 weeks" },
+          { "value": "over_three_weeks", "label": "Over 3 weeks (chronic persistent cough)" }
+        ]
+      },
+      {
+        "id": "associated_chest_signs",
+        "text": "Are there any chest symptoms?",
+        "options": [
+          { "value": "throat_scratch", "label": "Just throat soreness or upper airway irritation" },
+          { "value": "mild_chest_soreness", "label": "Sore chest muscles from frequent coughing" },
+          { "value": "sharp_pleuritic_pain", "label": "Sharp stabbing chest pain when taking a deep breath or high fever with breathlessness" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cold",
+    "name": "Cold, Flu & Congestion",
+    "category": "Minor Illness",
+    "severity": "Low",
+    "icon": "CloudSnow",
+    "shortDescription": "Runny nose, nasal congestion, sore throat, sneezing, and seasonal flu.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "cold_symptoms",
+        "text": "Which symptoms are most prominent?",
+        "options": [
+          { "value": "mild_upper_airway", "label": "Runny nose, sneezing, mild scratchy throat, clear nasal discharge" },
+          { "value": "moderate_flu_like", "label": "Nasal blockage, headache, body aches, mild fever, and fatigue" },
+          { "value": "severe_sinus_throat", "label": "Severe facial sinus pain, extreme difficulty swallowing even liquids, or high fever > 39°C" }
+        ]
+      },
+      {
+        "id": "duration_progression",
+        "text": "How is the illness progressing?",
+        "options": [
+          { "value": "improving_or_early", "label": "Early stage (1-5 days) or gradually improving" },
+          { "value": "prolonged_unimproving", "label": "Lasting over 10-14 days without any improvement" },
+          { "value": "worsening_after_recovery", "label": "Started getting better, then suddenly spiked high fever and severe cough ('double sickening')" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "headache",
+    "name": "Headache & Migraine",
+    "category": "Minor Illness",
+    "severity": "Low-High",
+    "icon": "Zap",
+    "shortDescription": "Tension headache, sinus pressure, migraine, or acute neurological red flags.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "headache_onset_intensity",
+        "text": "How did the headache start and how severe is the pain?",
+        "options": [
+          { "value": "gradual_mild_moderate", "label": "Gradual onset, dull band-like ache around forehead or temples (Tension type)" },
+          { "value": "throbbing_migraine", "label": "Pulsing/throbbing on one side, with nausea and sensitivity to light or sound" },
+          { "value": "sudden_thunderclap", "label": "Instantaneous 'Worst headache of my life' peaking within seconds (Thunderclap onset)" }
+        ]
+      },
+      {
+        "id": "neurological_red_flags",
+        "text": "Are any neurological symptoms present?",
+        "options": [
+          { "value": "none", "label": "None – vision, speech, and limb strength are completely normal" },
+          { "value": "migraine_aura", "label": "Temporary visual shimmering/zigzag lines known to patient from past migraines" },
+          { "value": "stroke_signs", "label": "Facial drooping, slurred speech, one-sided arm/leg weakness, sudden vision loss, or confusion" },
+          { "value": "head_trauma_fever", "label": "Occurred right after a head impact, OR accompanied by stiff neck, fever, and vomiting" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "minor-injuries",
+    "name": "Minor Cuts, Scrapes & Bites",
+    "category": "Minor Illness",
+    "severity": "Low",
+    "icon": "Bandage",
+    "shortDescription": "Abrasions, shallow grazes, paper cuts, splinter removal, and basic wound care.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "wound_cleanliness",
+        "text": "How clean is the wound?",
+        "options": [
+          { "value": "clean_superficial", "label": "Clean superficial scrape or small cut, no embedded debris" },
+          { "value": "dirty_grit", "label": "Contains dirt, gravel, rust, or garden soil that won't rinse away" },
+          { "value": "animal_human_bite", "label": "Caused by an animal or human bite, or rusty puncture nail" }
+        ]
+      },
+      {
+        "id": "infection_tetanus_status",
+        "text": "Are there signs of infection or outdated tetanus vaccination?",
+        "options": [
+          { "value": "fresh_no_infection", "label": "Fresh injury, no signs of redness spreading or pus; tetanus up to date" },
+          { "value": "tetanus_unknown", "label": "Tetanus booster was received more than 5-10 years ago or unknown" },
+          { "value": "active_infection", "label": "Red streaks spreading from wound, swelling, throbbing heat, foul pus, or fever" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stomach",
+    "name": "Stomach Discomfort & Acidity",
+    "category": "Minor Illness",
+    "severity": "Low-High",
+    "icon": "AlertCircle",
+    "shortDescription": "Indigestion, gastritis, cramps, nausea, diarrhea, or acute abdominal red flags.",
+    "estimatedTime": "1 min assessment",
+    "questions": [
+      {
+        "id": "pain_character_location",
+        "text": "Where is the pain located and how would you describe it?",
+        "options": [
+          { "value": "mild_generalized_cramps", "label": "Mild bloated feeling, heartburn, or general cramping relieved by passing gas" },
+          { "value": "moderate_persistent", "label": "Moderate crampy stomach ache with diarrhea or mild vomiting for 1-2 days" },
+          { "value": "severe_rlq_localized", "label": "Severe sharp pain focused in lower right abdomen (RLQ) that hurts when touched" },
+          { "value": "sudden_severe_rigid", "label": "Sudden excruciating pain, abdomen feels hard/rigid like a board" }
+        ]
+      },
+      {
+        "id": "gi_red_flags",
+        "text": "Are any of these critical GI red flags present?",
+        "options": [
+          { "value": "none", "label": "None – able to sip water and rest" },
+          { "value": "mild_dehydration", "label": "Feeling thirsty, dry mouth from diarrhea but can keep fluids down" },
+          { "value": "bleeding_severe_dehydration", "label": "Vomiting blood or coffee-ground material, black tarry stools, or inability to keep any fluid down for > 24 hours" },
+          { "value": "pregnant_severe_pain", "label": "Patient is pregnant with severe lower abdominal pain or vaginal bleeding" }
+        ]
+      }
+    ]
+  }
+]

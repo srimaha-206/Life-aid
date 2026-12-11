@@ -1,0 +1,106 @@
+[
+  {
+    "id": "hosp-001",
+    "name": "City General Hospital & Trauma Center",
+    "type": "Level 1 Trauma Center & General Hospital",
+    "emergencyOpen24x7": true,
+    "hasICU": true,
+    "hasBurnUnit": true,
+    "phone": "+1-555-0199",
+    "emergencyPhone": "911",
+    "address": "450 Medical Heights Blvd, Central District",
+    "coordinates": { "lat": 12.9716, "lng": 77.5946 },
+    "distanceKm": 1.2,
+    "rating": 4.8,
+    "availableServices": [
+      "24/7 Emergency Medicine",
+      "Level 1 Trauma Surgery",
+      "Advanced Cardiac Life Support",
+      "Pediatric ICU",
+      "Burn Unit",
+      "Anti-Snake Venom Bank"
+    ]
+  },
+  {
+    "id": "hosp-002",
+    "name": "Apollo Care Multi-Specialty Medical Center",
+    "type": "Tertiary Care Hospital",
+    "emergencyOpen24x7": true,
+    "hasICU": true,
+    "hasBurnUnit": false,
+    "phone": "+1-555-0245",
+    "emergencyPhone": "+1-555-0240",
+    "address": "88 Healthcare Avenue, West Wing",
+    "coordinates": { "lat": 12.9816, "lng": 77.6046 },
+    "distanceKm": 2.4,
+    "rating": 4.7,
+    "availableServices": [
+      "24/7 Emergency Department",
+      "Orthopedic Surgery",
+      "Stroke Care Unit",
+      "Blood Bank",
+      "Diagnostic Imaging (CT/MRI)"
+    ]
+  },
+  {
+    "id": "hosp-003",
+    "name": "St. Jude Community Hospital & Urgent Care",
+    "type": "Community Hospital & Emergency Clinic",
+    "emergencyOpen24x7": true,
+    "hasICU": true,
+    "hasBurnUnit": false,
+    "phone": "+1-555-0378",
+    "emergencyPhone": "+1-555-0399",
+    "address": "120 North Cross Road",
+    "coordinates": { "lat": 12.9616, "lng": 77.5846 },
+    "distanceKm": 3.8,
+    "rating": 4.5,
+    "availableServices": [
+      "Urgent Care & Minor Illness",
+      "Laceration & Wound Stitches",
+      "X-Ray & Splinting",
+      "Pharmacy 24/7"
+    ]
+  },
+  {
+    "id": "hosp-004",
+    "name": "Metro Regional Burn & Poison Center",
+    "type": "Specialized Emergency Center",
+    "emergencyOpen24x7": true,
+    "hasICU": true,
+    "hasBurnUnit": true,
+    "phone": "+1-555-0412",
+    "emergencyPhone": "+1-555-0499",
+    "address": "310 Science Park Road, East Sector",
+    "coordinates": { "lat": 12.9916, "lng": 77.6146 },
+    "distanceKm": 5.1,
+    "rating": 4.9,
+    "availableServices": [
+      "Specialized Burn Center",
+      "Toxicology & Poison Emergency",
+      "Hyperbaric Oxygen Therapy",
+      "Pediatric Trauma"
+    ]
+  },
+  {
+    "id": "hosp-005",
+    "name": "Sunrise Family Urgent Care & Walk-in Clinic",
+    "type": "Outpatient Urgent Care Clinic",
+    "emergencyOpen24x7": false,
+    "operatingHours": "7:00 AM - 11:00 PM Daily",
+    "hasICU": false,
+    "hasBurnUnit": false,
+    "phone": "+1-555-0550",
+    "emergencyPhone": "+1-555-0555",
+    "address": "15 Green Valley Plaza",
+    "coordinates": { "lat": 12.9516, "lng": 77.5746 },
+    "distanceKm": 1.8,
+    "rating": 4.4,
+    "availableServices": [
+      "Minor Injury & Cuts",
+      "Fever & Viral Care",
+      "Nebulization & Inhaler Support",
+      "Routine Tetanus Vaccines"
+    ]
+  }
+]

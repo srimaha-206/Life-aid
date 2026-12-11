@@ -1,0 +1,19 @@
+{
+  "name": "life-aid-backend",
+  "version": "1.0.0",
+  "description": "Rule-Based Emergency First Response and Homecare Guidance System - Backend API",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}

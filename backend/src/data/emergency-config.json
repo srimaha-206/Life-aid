@@ -1,0 +1,67 @@
+{
+  "defaultCountry": "Universal",
+  "countries": [
+    {
+      "code": "Universal",
+      "country": "International Universal",
+      "universal": "112",
+      "ambulance": "112",
+      "police": "112",
+      "fire": "112",
+      "poisonControl": "+1-800-222-1222",
+      "notes": "Standard GSM emergency number that works globally and routes to local dispatchers."
+    },
+    {
+      "code": "IN",
+      "country": "India",
+      "universal": "112",
+      "ambulance": "108 / 102",
+      "police": "100",
+      "fire": "101",
+      "poisonControl": "1800-116-117 (National Poison Information Centre - AIIMS)",
+      "womenHelpline": "1091",
+      "notes": "National Emergency Number 112 is active across all states and union territories."
+    },
+    {
+      "code": "US",
+      "country": "United States",
+      "universal": "911",
+      "ambulance": "911",
+      "police": "911",
+      "fire": "911",
+      "poisonControl": "1-800-222-1222 (American Association of Poison Control)",
+      "suicideHelpline": "988",
+      "notes": "Dial 911 for all immediate life-threatening emergencies."
+    },
+    {
+      "code": "UK",
+      "country": "United Kingdom",
+      "universal": "999",
+      "ambulance": "999 / 112",
+      "police": "999",
+      "fire": "999",
+      "nonEmergency": "111 (NHS Non-Emergency Guidance)",
+      "notes": "Dial 999 for emergencies or 111 for urgent non-emergency medical guidance."
+    },
+    {
+      "code": "AU",
+      "country": "Australia",
+      "universal": "000",
+      "ambulance": "000",
+      "police": "000",
+      "fire": "000",
+      "poisonControl": "13 11 26",
+      "notes": "Triple Zero (000) is Australia's primary emergency service number."
+    },
+    {
+      "code": "CA",
+      "country": "Canada",
+      "universal": "911",
+      "ambulance": "911",
+      "police": "911",
+      "fire": "911",
+      "poisonControl": "1-844-POISON-X",
+      "notes": "911 routes to municipal emergency dispatch."
+    }
+  ]
+}

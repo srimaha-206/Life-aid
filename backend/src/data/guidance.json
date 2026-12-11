@@ -1,0 +1,1188 @@
+{
+  "bleeding": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Minor Wound / Controlled",
+      "summary": "Minor surface scrape or small cut with controlled bleeding. Can be safely managed with basic first aid and home dressing.",
+      "steps": [
+        "Wash your hands thoroughly with soap and clean running water before touching the wound.",
+        "Apply gentle direct pressure over the cut using a sterile gauze pad or clean cloth for 2 to 5 minutes.",
+        "Rinse the wound gently under lukewarm running tap water for 1-2 minutes to wash away any loose dirt. Do NOT scrub.",
+        "Pat the surrounding skin dry with a clean cloth. Apply a thin layer of petroleum jelly or antiseptic ointment.",
+        "Cover the wound with a sterile adhesive bandage (Band-Aid) or sterile dressing to keep dirt out.",
+        "Change the bandage daily, or sooner if it gets wet or soiled."
+      ],
+      "precautions": [
+        "Avoid touching the inner surface of sterile dressings.",
+        "Monitor the cut over the next 48 hours for signs of infection (increased redness, warmth, throbbing pain, or pus)."
+      ],
+      "dos": [
+        "Do wash the wound with plain clean water and mild soap.",
+        "Do keep the wound covered until a secure scab forms.",
+        "Do check if your tetanus vaccine was within the last 10 years."
+      ],
+      "donts": [
+        "Do NOT apply harsh chemicals like pure alcohol or iodine directly into the open cut (this damages healthy healing tissue).",
+        "Do NOT pick at scabs or scratch the healing skin.",
+        "Do NOT blow on the wound with your breath (introduces oral bacteria)."
+      ],
+      "warningSigns": [
+        "Bleeding restarts and does not stop after 10 minutes of direct pressure.",
+        "Red streaks spreading outward from the wound toward the heart.",
+        "Yellow or cloudy pus draining from the cut accompanied by localized fever."
+      ],
+      "medicalRecommendation": "Self-care at home is appropriate. Visit a local clinic if you need a tetanus booster or if redness develops after 48 hours.",
+      "timer": {
+        "title": "Direct Pressure Hold Timer",
+        "durationSeconds": 300,
+        "description": "Hold firm, continuous pressure without lifting the gauze to check."
+      }
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Deep Cut / Moderate Bleeding",
+      "summary": "Deep laceration or puncture with steady bleeding. Requires prompt first-aid stabilization and likely clinical closure (stitches) within 6-8 hours.",
+      "steps": [
+        "Apply firm, continuous direct pressure on the wound using sterile gauze or a clean folded towel for a full 10 minutes.",
+        "Elevate the bleeding limb above the level of the heart (if no fracture is suspected) to reduce blood flow pressure.",
+        "If blood soaks through the dressing, do NOT remove the first pad. Place additional pads on top and press harder.",
+        "Once bleeding slows, secure a firm pressure bandage wrapping over the pads.",
+        "Keep the patient sitting or lying down comfortably and calm to prevent fainting.",
+        "Arrange transport to an urgent care clinic or emergency clinic for wound inspection and possible stitches/tetanus shot."
+      ],
+      "precautions": [
+        "Do not remove embedded foreign objects (glass, metal) as they may be plugging deep arteries.",
+        "Do not remove the initial blood-soaked gauze; removing it disrupts early clot formation."
+      ],
+      "dos": [
+        "Do maintain firm, uninterrupted pressure for at least 10 minutes.",
+        "Do elevate the injured limb above heart level.",
+        "Do seek medical closure within 6 to 8 hours for best healing."
+      ],
+      "donts": [
+        "Do NOT remove deeply embedded objects; stabilize them in place with bulky dressings around the base.",
+        "Do NOT apply a tight improvised tourniquet unless trained and faced with catastrophic hemorrhage.",
+        "Do NOT give the patient aspirin (which thins the blood)."
+      ],
+      "warningSigns": [
+        "Wound edges gap widely (> 0.5 cm) or fat/muscle tissue is visible.",
+        "Numbness, loss of sensation, or inability to move fingers/toes past the cut.",
+        "Patient feels dizzy, pale, or weak."
+      ],
+      "medicalRecommendation": "Seek prompt medical care at an Urgent Care clinic or Hospital Emergency Room within 6 hours for wound closure and tetanus review.",
+      "timer": {
+        "title": "10-Minute Firm Pressure Hold",
+        "durationSeconds": 600,
+        "description": "Keep firm, continuous pressure. Do not peek beneath the gauze until the timer completes."
+      }
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - SEVERE / LIFE-THREATENING HEMORRHAGE",
+      "summary": "Severe arterial or heavy uncontrolled bleeding with signs of impending hemorrhagic shock. Immediate emergency dispatch is required.",
+      "steps": [
+        "CALL EMERGENCY SERVICES (112 / 911 / Local EMS) IMMEDIATELY or shout for someone nearby to call.",
+        "Apply MAXIMUM direct pressure immediately with two hands using whatever clean cloth, towel, or sterile dressing is available.",
+        "If trained and bleeding is on an arm or leg and direct pressure fails, apply a commercial tourniquet 2-3 inches above the wound (never over a joint). Note the exact application time.",
+        "Lay the patient flat on their back. Elevate their legs 12 inches (if no spinal or head injury is suspected) to maintain blood flow to vital organs.",
+        "Cover the patient with a blanket or jacket to prevent hypothermia (cold accelerates shock).",
+        "Keep the patient calm, conscious, and talk to them continuously until paramedics arrive on scene."
+      ],
+      "precautions": [
+        "Never release pressure to see if bleeding has stopped.",
+        "Never apply a tourniquet around the neck or directly over a joint."
+      ],
+      "dos": [
+        "Do call emergency services immediately.",
+        "Do use body weight to lean into direct pressure over the bleeding artery.",
+        "Do keep the patient warm with a blanket.",
+        "Do record the exact time if a tourniquet is applied."
+      ],
+      "donts": [
+        "Do NOT remove saturated dressings — always add more on top.",
+        "Do NOT give anything to eat or drink (surgery may be needed urgently).",
+        "Do NOT move the patient unless they are in immediate external danger (fire, traffic)."
+      ],
+      "warningSigns": [
+        "Spurting bright red blood in rhythm with heartbeats.",
+        "Loss of consciousness, extreme pallor, rapid shallow breathing, cold clammy skin.",
+        "Unresponsive or confused patient."
+      ],
+      "medicalRecommendation": "EMERGENCY: Call EMS / 112 / 911 immediately. This is a life-threatening critical medical emergency.",
+      "timer": {
+        "title": "Continuous Pressure Hold & EMS Countdown",
+        "durationSeconds": 600,
+        "description": "Maintain maximum two-handed direct pressure until EMS takes over."
+      }
+    }
+  },
+  "burns": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Superficial First-Degree Burn",
+      "summary": "Minor superficial burn (sunburn or brief hot surface contact). Outer epidermis affected without blister formation.",
+      "steps": [
+        "Cool the burn immediately under cool, gently running tap water for 10 to 20 minutes.",
+        "Gently remove rings, watches, or restrictive clothing near the burned area before swelling starts.",
+        "Apply pure aloe vera gel or a gentle moisturizing lotion to soothe the skin.",
+        "Leave the area open to air or apply a loose sterile non-stick bandage if needed to protect from friction.",
+        "Over-the-counter pain relievers (like ibuprofen or paracetamol) can be taken if needed for comfort."
+      ],
+      "precautions": [
+        "Never use ice or ice water directly on burned skin.",
+        "Avoid tight dressings that press against sensitive skin."
+      ],
+      "dos": [
+        "Do cool the burn with running tap water for 10-20 minutes.",
+        "Do remove tight jewelry promptly.",
+        "Do drink plenty of fluids to stay hydrated."
+      ],
+      "donts": [
+        "Do NOT apply butter, oil, toothpaste, mayonnaise, or flour to burns (traps heat and breeds infection).",
+        "Do NOT apply ice directly (causes tissue frostbite on damaged skin).",
+        "Do NOT peel flaking skin."
+      ],
+      "warningSigns": [
+        "Burn blisters develop later or pain becomes excruciating.",
+        "Signs of heat exhaustion (dizziness, nausea, extreme headache)."
+      ],
+      "medicalRecommendation": "Home care is usually sufficient. Consult a doctor if pain worsens after 48 hours.",
+      "timer": {
+        "title": "Cool Water Flush Timer",
+        "durationSeconds": 900,
+        "description": "Keep cool running water flowing over the burn to draw out latent heat."
+      }
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Partial Thickness / Blistered Burn",
+      "summary": "Second-degree burn with intact or broken blisters, moderate surface area. High risk of infection; clinical assessment recommended.",
+      "steps": [
+        "Immediately hold the burn under cool running tap water for a minimum of 20 minutes.",
+        "Carefully remove tight clothing, rings, and jewelry before swelling occurs. Do NOT rip away clothing that is stuck to the burn.",
+        "Cover the burn loosely with clean, non-adherent sterile dressing or clear plastic food wrap (placed smoothly without wrapping tightly).",
+        "Elevate the burned limb above heart level to decrease throbbing and edema.",
+        "Take over-the-counter pain relief if tolerated.",
+        "Visit an urgent care center or burn clinic for sterile dressing and blister evaluation."
+      ],
+      "precautions": [
+        "Do not puncture blisters; the blister roof is the body's natural sterile biological bandage.",
+        "Do not apply greasy ointments or creams before a doctor inspects the wound depth."
+      ],
+      "dos": [
+        "Do flush with cool water for at least 20 minutes.",
+        "Do cover loosely with clean plastic wrap or non-stick sterile gauze.",
+        "Do seek medical dressing at a clinic."
+      ],
+      "donts": [
+        "Do NOT pop or puncture blisters.",
+        "Do NOT peel away fabric melted or stuck to the burn wound.",
+        "Do NOT use fluffy cotton wool (fibers stick to raw tissue)."
+      ],
+      "warningSigns": [
+        "Blisters cover an area larger than the patient's palm.",
+        "Burn is on hands, feet, face, groin, or major joint.",
+        "Pus discharge, foul odor, or worsening throbbing redness."
+      ],
+      "medicalRecommendation": "Seek evaluation at an Urgent Care or Hospital Emergency Room today.",
+      "timer": {
+        "title": "20-Minute Cool Running Water Protocol",
+        "durationSeconds": 1200,
+        "description": "Continuous cool running water is the single most effective intervention to prevent deeper tissue destruction."
+      }
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - SEVERE / FULL-THICKNESS OR CHEMICAL/ELECTRICAL BURN",
+      "summary": "Third-degree burn, extensive surface area, chemical/electrical burn, or airway involvement. High risk of shock, airway compromise, and systemic collapse.",
+      "steps": [
+        "CALL EMERGENCY SERVICES (112 / 911) IMMEDIATELY.",
+        "Ensure the scene is safe (disconnect power source for electrical burns, move away from fire/smoke).",
+        "Check airway and breathing. If trapped in smoke, watch for soot around nostrils, singed facial hair, or hoarse voice.",
+        "For chemical burns: Brush off dry powders first, then flush skin with large volumes of running water for 20+ minutes.",
+        "Cover the burned area loosely with a clean, dry sheet, sterile dressing, or plastic cling film. Do NOT apply cold water to large full-body burns (prevents severe hypothermia).",
+        "Treat for shock: Lay patient flat, keep warm with a clean blanket, and monitor breathing until EMS arrives."
+      ],
+      "precautions": [
+        "Do not immerse large extensive burns in cold water baths (leads to fatal hypothermia).",
+        "For electrical burns, remember that internal organ damage may be severe despite small skin entry/exit marks."
+      ],
+      "dos": [
+        "Do call emergency services immediately.",
+        "Do protect the patient's airway and monitor consciousness.",
+        "Do cover burns with a clean dry sheet."
+      ],
+      "donts": [
+        "Do NOT touch the victim in electrical accidents until the power source is confirmed off.",
+        "Do NOT apply ointments, butter, ice, or adhesive bandages.",
+        "Do NOT give food or drink."
+      ],
+      "warningSigns": [
+        "Charred black, white leathery skin with numbness.",
+        "Difficulty breathing, wheezing, cough with black soot.",
+        "Electrical burn with irregular heart rhythm or unconsciousness."
+      ],
+      "medicalRecommendation": "CRITICAL EMERGENCY: Call 112 / 911 immediately. Patient requires specialized Burn Center / Trauma ICU care."
+    }
+  },
+  "fractures": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Minor Sprain / Soft Tissue Strain",
+      "summary": "Mild ligament sprain or muscle strain with preserved weight-bearing ability and minimal deformity.",
+      "steps": [
+        "Follow the R.I.C.E. protocol: Rest, Ice, Compression, Elevation.",
+        "REST: Stop activity and avoid putting unnecessary weight on the injured limb.",
+        "ICE: Apply a cold pack or bag of frozen peas wrapped in a cloth towel for 15-20 minutes every 2-3 hours.",
+        "COMPRESSION: Wrap the joint with an elastic bandage (ACE wrap) snugly, but not so tight that it cuts off circulation.",
+        "ELEVATION: Prop the injured limb up on pillows above the level of the heart to minimize swelling.",
+        "Use over-the-counter pain relievers if appropriate."
+      ],
+      "precautions": [
+        "Never apply ice directly to bare skin.",
+        "Loosen the elastic bandage immediately if toes or fingers become cold, pale, or tingle."
+      ],
+      "dos": [
+        "Do keep the joint supported and rested.",
+        "Do elevate the limb above heart level.",
+        "Do wrap with an elastic compression bandage."
+      ],
+      "donts": [
+        "Do NOT massage or apply hot water / heating pads during the first 48 hours (heat worsens internal swelling).",
+        "Do NOT push through pain to continue vigorous activity.",
+        "Do NOT wrap bandages too tightly."
+      ],
+      "warningSigns": [
+        "Inability to take 4 steps independently after 24 hours.",
+        "Severe pinpoint bone tenderness directly over joint bones."
+      ],
+      "medicalRecommendation": "Manage with R.I.C.E. at home. Schedule a clinic visit for an X-ray if weight-bearing is impossible after 24 hours.",
+      "timer": {
+        "title": "15-Minute Cold Pack Application",
+        "durationSeconds": 900,
+        "description": "Apply cold pack wrapped in a thin towel. Remove when timer ends to protect skin."
+      }
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Suspected Closed Fracture / Severe Sprain",
+      "summary": "Probable bone fracture or high-grade ligament tear without broken skin. Immediate splinting and orthopedic evaluation required.",
+      "steps": [
+        "Immobilize the limb in the position found. Do NOT attempt to straighten or force the bone back into place.",
+        "Support the injured area above and below the suspected fracture site using an improvised splint (rolled magazine, cardboard, or wooden board) padded with soft cloth.",
+        "Secure the splint with cloth ties or bandages, avoiding direct pressure over the fracture site.",
+        "Apply an ice pack wrapped in a towel over the splinted area to reduce swelling and pain.",
+        "Elevate the splinted limb gently if doing so does not increase pain.",
+        "Transport the patient safely to an emergency department or urgent orthopedic center."
+      ],
+      "precautions": [
+        "Do not let the patient eat or drink in case sedation or orthopedic surgery is required.",
+        "Check finger/toe sensation and pulse before and after applying a splint."
+      ],
+      "dos": [
+        "Do immobilize the joints above and below the injury.",
+        "Do check circulation frequently in fingers and toes.",
+        "Do seek medical imaging (X-ray)."
+      ],
+      "donts": [
+        "Do NOT attempt to realign or snap crooked bones back into position.",
+        "Do NOT test the bone by forcing the patient to stand or bear weight.",
+        "Do NOT remove clothing forcefully; cut along seams if necessary."
+      ],
+      "warningSigns": [
+        "Tingling, numbness, or pale/blue skin distal to the injury.",
+        "Rapidly expanding hard hematoma."
+      ],
+      "medicalRecommendation": "Go to an Emergency Room or Urgent Orthopedic Care facility immediately for X-ray imaging and casting."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - OPEN FRACTURE / NEUROVASCULAR COMPROMISE",
+      "summary": "Compound/open fracture with bone piercing skin, severe traumatic deformity, or loss of distal blood flow. High risk of severe infection and limb loss.",
+      "steps": [
+        "CALL EMERGENCY SERVICES (112 / 911) IMMEDIATELY.",
+        "Do NOT push exposed bone back inside the wound.",
+        "Cover the exposed bone and open wound with a sterile, moist dressing or clean cloth to protect from airborne contamination.",
+        "Apply gentle pressure around the wound edges if severe bleeding is present, but avoid pressing directly on the bone ends.",
+        "Immobilize the entire limb with a rigid splint without moving the broken bone.",
+        "Keep the patient lying flat, warm, and calm. Monitor pulse and breathing until paramedics arrive."
+      ],
+      "precautions": [
+        "Do not touch exposed bone ends.",
+        "Do not wash the inside of an open fracture with tap water."
+      ],
+      "dos": [
+        "Do call emergency services immediately.",
+        "Do cover exposed bone with sterile dressing.",
+        "Do keep the patient completely still and supported."
+      ],
+      "donts": [
+        "Do NOT attempt to push bone fragments back into the body.",
+        "Do NOT manipulate the angle of the limb.",
+        "Do NOT give anything by mouth."
+      ],
+      "warningSigns": [
+        "Bone visible outside skin.",
+        "Absent pulse in foot or wrist, limb is pale, cold, or blue.",
+        "Severe traumatic pain with signs of shock."
+      ],
+      "medicalRecommendation": "CRITICAL EMERGENCY: Call 112 / 911 immediately. Emergency orthopedic surgical debridement and reduction is required."
+    }
+  },
+  "fainting": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Simple Vasovagal Syncope (Recovered)",
+      "summary": "Brief episode of fainting (< 30 seconds) caused by standing quickly, dehydration, heat, or mild emotional stress. Patient is alert and recovering.",
+      "steps": [
+        "Keep the person lying flat on their back for 10-15 minutes.",
+        "Elevate their legs 12 inches (30 cm) on cushions to assist blood return to the brain.",
+        "Loosen tight collars, ties, belts, or restrictive clothing around the neck and chest.",
+        "Ensure plenty of fresh air (open windows, use a fan, move crowds away).",
+        "Once fully alert and sitting upright without dizziness, offer cool water or an electrolyte drink in small sips.",
+        "Advise the person to rest quietly and stand up very slowly when ready."
+      ],
+      "precautions": [
+        "Do not let the person jump up quickly; sudden standing causes immediate re-fainting.",
+        "Ensure the head was not struck during the fall."
+      ],
+      "dos": [
+        "Do elevate legs 12 inches above heart level.",
+        "Do provide fresh air and loosen tight clothing.",
+        "Do allow resting flat for at least 10-15 minutes."
+      ],
+      "donts": [
+        "Do NOT slap, splash cold water, or shake the person.",
+        "Do NOT give fluids while the person is still drowsy (choking hazard).",
+        "Do NOT rush them to stand up."
+      ],
+      "warningSigns": [
+        "Fainting recurs upon sitting up.",
+        "Mild headache or nausea develops."
+      ],
+      "medicalRecommendation": "Rest at home. See a primary care doctor if fainting happens repeatedly or without clear triggers."
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Syncope with Prolonged Confusion / Fall Trauma",
+      "summary": "Patient fainted and is awake but remains drowsy, confused, or has sustained a moderate bump to the head during the fall.",
+      "steps": [
+        "Keep the patient resting comfortably lying down. Do not force them to walk.",
+        "Inspect the head, neck, and limbs for bruising, swelling, or cuts from the fall.",
+        "If a head bump is present, apply an ice pack wrapped in a cloth to the bump.",
+        "Check pupil symmetry, orientation (ask their name, location, and day), and limb strength.",
+        "Monitor breathing and pulse continuously.",
+        "Arrange a medical evaluation at an urgent care or emergency department."
+      ],
+      "precautions": [
+        "Do not leave the patient unattended.",
+        "Do not allow them to drive a vehicle."
+      ],
+      "dos": [
+        "Do keep them lying down comfortably.",
+        "Do inspect for injury from the fall.",
+        "Do arrange medical evaluation."
+      ],
+      "donts": [
+        "Do NOT allow the person to drive or operate machinery.",
+        "Do NOT give sedatives or alcohol.",
+        "Do NOT dismiss confusion or memory loss."
+      ],
+      "warningSigns": [
+        "Persistent disorientation or memory gap regarding the event.",
+        "Vomiting after waking up.",
+        "Unequal pupils or worsening headache."
+      ],
+      "medicalRecommendation": "Take the patient to an Urgent Care or Emergency Department for medical assessment and concussion screening."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - UNRESPONSIVE / CARDIAC OR NEUROLOGICAL COLLAPSE",
+      "summary": "Patient remains unconscious (> 1-2 minutes), has irregular breathing, had seizure convulsions, or complained of chest pain before collapse. Immediate resuscitation readiness required.",
+      "steps": [
+        "CALL EMERGENCY SERVICES (112 / 911) IMMEDIATELY.",
+        "CHECK RESPONSIVENESS: Tap shoulders firmly and shout 'Are you okay?'.",
+        "CHECK BREATHING: Look, listen, and feel for normal breathing for 10 seconds.",
+        "IF UNCONSCIOUS BUT BREATHING NORMALLY: Place in the RECOVERY POSITION (roll onto their side, tilt chin up to keep airway open, bend top knee as a prop).",
+        "IF UNCONSCIOUS AND NOT BREATHING (OR ONLY GASPING): START CPR IMMEDIATELY. Place heel of hand in center of chest, push hard and fast (100-120 beats per minute, 2 inches deep).",
+        "Send someone to fetch an Automated External Defibrillator (AED) if available. Follow AED voice prompts."
+      ],
+      "precautions": [
+        "Agonal gasps are NOT normal breathing — treat gasping as cardiac arrest and start CPR.",
+        "Never leave an unconscious patient flat on their back unsupervised (tongue or vomit can block airway)."
+      ],
+      "dos": [
+        "Do call emergency services immediately.",
+        "Do place in recovery position if breathing.",
+        "Do start continuous chest compressions (CPR) if not breathing.",
+        "Do ask for an AED in public venues."
+      ],
+      "donts": [
+        "Do NOT put anything into the patient's mouth.",
+        "Do NOT delay CPR to check for a pulse if untrained.",
+        "Do NOT hold down a seizing person."
+      ],
+      "warningSigns": [
+        "No response to loud shouting or painful stimuli.",
+        "Gasping, snoring, or absent breathing.",
+        "Cyanosis (blue lips/fingers), seizure jerking, or incontinence."
+      ],
+      "medicalRecommendation": "CRITICAL EMERGENCY: Call 112 / 911 immediately. Start bystander CPR if not breathing normally.",
+      "timer": {
+        "title": "CPR Chest Compression Cadence (110 BPM)",
+        "durationSeconds": 120,
+        "cadenceBpm": 110,
+        "description": "Push hard and fast in the center of the chest to the beat (100-120 compressions per minute)."
+      }
+    }
+  },
+  "breathing": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Mild Shortness of Breath (Exertional/Transient)",
+      "summary": "Mild breathlessness related to minor physical exertion or anxiety, with full sentence speech and no cyanosis.",
+      "steps": [
+        "Help the person sit comfortably upright, leaning slightly forward with forearms supported on a table or knees (Tripod position).",
+        "Loosen tight neckwear, ties, or restrictive clothing around the waist and chest.",
+        "Guide the person through slow, rhythmic pursed-lip breathing: Inhale slowly through the nose for 2 counts, exhale gently through pursed lips for 4 counts.",
+        "Open windows to provide cool, circulating fresh air.",
+        "If the person has a prescribed rescue inhaler for mild known asthma, allow them to take 2 puffs."
+      ],
+      "precautions": [
+        "Do not allow the person to lie flat on their back (lying down increases the work of breathing).",
+        "Keep the environment calm and quiet."
+      ],
+      "dos": [
+        "Do sit upright in a tripod posture.",
+        "Do practice slow pursed-lip breathing.",
+        "Do use a prescribed rescue inhaler if indicated."
+      ],
+      "donts": [
+        "Do NOT lie flat on the bed or floor.",
+        "Do NOT crowd around the person.",
+        "Do NOT breathe into a paper bag unless specifically prescribed by a physician."
+      ],
+      "warningSigns": [
+        "Breathlessness worsens despite rest and inhaler.",
+        "Talking becomes limited to short phrases."
+      ],
+      "medicalRecommendation": "Rest and monitor. If breathlessness does not improve within 30 minutes, contact a physician."
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Moderate Asthma Exacerbation / Wheezing",
+      "summary": "Moderate respiratory distress with audible wheeze, speaking in short phrases. Requires immediate bronchodilator protocol.",
+      "steps": [
+        "Sit the person completely upright immediately. Do NOT let them lie down.",
+        "Administer their prescribed fast-acting rescue inhaler (e.g., Albuterol/Salbutamol), preferably using a spacer device: Give 4 separate puffs, taking 4 slow breaths after each puff.",
+        "Wait 4 minutes. If there is little or no improvement, administer another 4 puffs.",
+        "Keep the person calm and minimize all physical movement.",
+        "If symptoms do not rapidly ease after the second round of inhaler doses, prepare for immediate emergency transfer."
+      ],
+      "precautions": [
+        "Do not delay seeking medical care if the rescue inhaler provides only transient relief."
+      ],
+      "dos": [
+        "Do use the rescue inhaler with a spacer if available.",
+        "Do keep the person sitting upright.",
+        "Do time inhaler doses carefully (4 puffs, wait 4 mins)."
+      ],
+      "donts": [
+        "Do NOT allow lying down.",
+        "Do NOT ignore audible wheezing or rib retractions.",
+        "Do NOT expose to smoke, strong perfumes, or cold drafts."
+      ],
+      "warningSigns": [
+        "Person becomes exhausted or drowsy.",
+        "Inhaler provides no relief after 10-15 minutes.",
+        "Speaking reduced to single words."
+      ],
+      "medicalRecommendation": "If inhaler does not resolve symptoms within 10 minutes, go to an Emergency Department or Urgent Care facility immediately."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - SEVERE RESPIRATORY FAILURE / ANAPHYLAXIS / CHOKING",
+      "summary": "Severe airway compromise: cannot speak, blue lips, severe stridor, anaphylaxis, or complete airway obstruction. Immediate emergency action required.",
+      "steps": [
+        "CALL EMERGENCY SERVICES (112 / 911) IMMEDIATELY.",
+        "IF CHOKING (Unable to breathe, speak, or cough): Stand behind patient, deliver 5 sharp BACK BLOWS between shoulder blades, followed by 5 ABDOMINAL THRUSTS (Heimlich maneuver). Repeat until object is dislodged or patient becomes unconscious.",
+        "IF ANAPHYLAXIS (Swollen tongue/lips, hives, throat closing): Administer EPINEPHRINE AUTO-INJECTOR (EpiPen) immediately into the outer mid-thigh. Hold firmly for 3-5 seconds, then massage area.",
+        "IF SEVERE ASTHMA / RESPIRATORY DISTRESS: Sit upright, administer 10 puffs of rescue inhaler one at a time through a spacer while waiting for EMS.",
+        "IF PATIENT BECOMES UNCONSCIOUS: Lower to floor, call 911/112, and start CPR compressions. Check mouth for visible foreign objects before rescue breaths."
+      ],
+      "precautions": [
+        "Do not use abdominal thrusts on infants under 1 year (use 5 back slaps and 5 chest thrusts instead).",
+        "Never perform blind finger sweeps in the mouth."
+      ],
+      "dos": [
+        "Do call emergency services immediately.",
+        "Do administer EpiPen into outer thigh for anaphylaxis.",
+        "Do perform Heimlich maneuver for choking victims.",
+        "Do start CPR if the patient becomes unresponsive."
+      ],
+      "donts": [
+        "Do NOT hesitate to use an EpiPen in severe allergies.",
+        "Do NOT force a choking person who is still coughing forcefully to receive back slaps (encourage coughing).",
+        "Do NOT lay a breathless patient flat on their back."
+      ],
+      "warningSigns": [
+        "Inability to speak more than a single gasp.",
+        "Blue discoloration around lips or tongue (severe hypoxia).",
+        "Chest wall and neck muscles straining intensely (sternal retractions).",
+        "Silent choking panic."
+      ],
+      "medicalRecommendation": "CRITICAL LIFE THREAT: Call 112 / 911 immediately. Immediate paramedic intubation / airway intervention required."
+    }
+  },
+  "snake-bite": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low-to-Medium Risk - Suspected Dry / Non-Venomous Bite",
+      "summary": "Bite without progressive swelling or systemic signs. However, all snake bites require mandatory clinical observation.",
+      "steps": [
+        "Move safely away from the snake to avoid further strikes. Do NOT attempt to catch or kill the snake.",
+        "Keep the victim calm, still, and resting quietly (movement speeds venom circulation).",
+        "Gently wash the bite area with clean water and mild soap. Pat dry.",
+        "Remove all jewelry, rings, watches, and tight clothing from the bitten limb immediately before swelling develops.",
+        "Immobilize the bitten limb with a splint or sling at heart level.",
+        "Transport to a hospital equipped with anti-snake venom (ASV) for mandatory observation."
+      ],
+      "precautions": [
+        "Never assume a snake bite is harmless; venom effects can take up to 2-4 hours to manifest."
+      ],
+      "dos": [
+        "Do keep the patient completely calm and still.",
+        "Do remove all rings and jewelry from the limb immediately.",
+        "Do transport to a hospital with anti-venom capability."
+      ],
+      "donts": [
+        "Do NOT cut the bite wound with knives or razor blades.",
+        "Do NOT attempt to suck out venom with your mouth or suction devices.",
+        "Do NOT apply a tight arterial tourniquet (causes tissue gangrene).",
+        "Do NOT apply ice, herbs, chemicals, or electrical shocks to the bite."
+      ],
+      "warningSigns": [
+        "Swelling starts spreading past the bite joint.",
+        "Nausea, dizziness, or tingling in the face."
+      ],
+      "medicalRecommendation": "Go to the nearest Hospital Emergency Department for mandatory medical observation and anti-venom readiness."
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Local Envenomation Signs",
+      "summary": "Distinct fang marks, localized moderate swelling, and pain. Envenomation likely; rapid hospital transport required.",
+      "steps": [
+        "Keep the patient lying completely still. Minimize all physical movement.",
+        "For neurotoxic snakes (Kraits, Cobras, Mambas): Apply a broad pressure immobilization bandage firmly along the entire limb (tension similar to a sprained ankle wrap) and splint the limb.",
+        "Mark the leading edge of swelling on the skin with a pen along with the time to track progression.",
+        "Keep the limb at heart level (not elevated high, not dangling down).",
+        "Arrange rapid emergency vehicular transport to the nearest hospital with anti-venom supplies."
+      ],
+      "precautions": [
+        "Do not allow the patient to walk or exert themselves."
+      ],
+      "dos": [
+        "Do immobilize the entire limb with a firm bandage and splint.",
+        "Do mark the swelling boundary with a pen every 15 minutes.",
+        "Do transport immediately to a hospital."
+      ],
+      "donts": [
+        "Do NOT apply a tight tourniquet.",
+        "Do NOT cut, burn, or suction the bite.",
+        "Do NOT give alcohol, aspirin, or caffeinated drinks."
+      ],
+      "warningSigns": [
+        "Swelling moves past wrist or knee.",
+        "Difficulty keeping eyes open (drooping eyelids / ptosis)."
+      ],
+      "medicalRecommendation": "Transport immediately to the nearest Hospital Emergency Room for Anti-Snake Venom (ASV) evaluation."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - SEVERE ENVENOMATION (NEUROTOXIC / HEMOTOXIC)",
+      "summary": "Severe envenomation with rapid swelling, drooping eyelids (ptosis), difficulty swallowing/breathing, slurred speech, or spontaneous bleeding. Critical medical emergency.",
+      "steps": [
+        "CALL EMERGENCY SERVICES (112 / 911) or arrange immediate emergency transport to a major hospital with ICU and Anti-Venom.",
+        "Keep the patient lying completely flat and still. Reassure them constantly.",
+        "Ensure the airway is clear. If vomiting occurs, turn patient onto their side in the recovery position.",
+        "If breathing becomes shallow, labored, or stops, be prepared to support with rescue breaths and CPR.",
+        "Apply a firm pressure immobilization bandage over the entire limb if not already done.",
+        "Notify the receiving hospital in advance that a severe snake envenomation case is en route."
+      ],
+      "precautions": [
+        "Venom can cause respiratory paralysis within 30-60 minutes in severe neurotoxic bites."
+      ],
+      "dos": [
+        "Do call emergency services immediately.",
+        "Do monitor airway and breathing constantly.",
+        "Do keep the patient in recovery position if vomiting.",
+        "Do alert the hospital to prepare Anti-Snake Venom (ASV)."
+      ],
+      "donts": [
+        "Do NOT waste time trying to catch the snake.",
+        "Do NOT allow any physical exertion or walking.",
+        "Do NOT give food, drinks, or medications by mouth."
+      ],
+      "warningSigns": [
+        "Drooping eyelids, double vision, inability to speak or swallow.",
+        "Spontaneous bleeding from gums, nose, or bite puncture.",
+        "Paralysis spreading to respiratory muscles."
+      ],
+      "medicalRecommendation": "CRITICAL EMERGENCY: Immediate hospital admission to Trauma ICU for Anti-Snake Venom (ASV) infusion and mechanical ventilation support."
+    }
+  },
+  "fever": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Mild Viral Fever",
+      "summary": "Mild elevation in body temperature with good alertness and hydration. Suitable for supportive home care.",
+      "steps": [
+        "Encourage plenty of fluids: water, clear broths, oral rehydration solution (ORS), or herbal teas to prevent dehydration.",
+        "Dress in lightweight, breathable cotton clothing and keep room temperature comfortably cool (20-22°C / 68-72°F).",
+        "Encourage adequate bed rest to allow the immune system to fight the infection.",
+        "If uncomfortable, take paracetamol (acetaminophen) or ibuprofen according to age-appropriate package dosage instructions.",
+        "Gently sponge the forehead, neck, and armpits with lukewarm (not cold) water if fever causes distress.",
+        "Monitor body temperature with a digital thermometer every 4-6 hours."
+      ],
+      "precautions": [
+        "Never give Aspirin to children or teenagers with fever (risk of Reye's syndrome, a fatal liver/brain condition).",
+        "Avoid cold water or alcohol baths (causes violent shivering which spikes core temperature)."
+      ],
+      "dos": [
+        "Do drink plenty of fluids and ORS.",
+        "Do wear light breathable clothing.",
+        "Do use paracetamol or ibuprofen as per dosage guidelines."
+      ],
+      "donts": [
+        "Do NOT give Aspirin to anyone under 19 years old.",
+        "Do NOT bundle up in heavy blankets (traps heat and raises fever).",
+        "Do NOT use alcohol rubs or ice water baths."
+      ],
+      "warningSigns": [
+        "Fever exceeds 39°C (102.2°F) or lasts longer than 3 days.",
+        "Signs of dehydration (dark urine, sunken eyes, dry mouth)."
+      ],
+      "medicalRecommendation": "Manage with supportive home care and hydration. Consult a doctor if fever persists beyond 3 days."
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Moderate Persistent Fever",
+      "summary": "Moderate fever (38.5°C - 39.5°C) lasting 2-3 days, or fever in a child aged 3 months to 5 years. Clinical evaluation recommended.",
+      "steps": [
+        "Maintain active hydration: Offer sips of ORS or water every 15 minutes.",
+        "Administer antipyretics (paracetamol or ibuprofen) at strict scheduled intervals as advised by a doctor or pharmacist.",
+        "Use lukewarm water sponging for 15 minutes to bring down fever comfort levels.",
+        "Keep a temperature log recording time, temperature readings, and medications given.",
+        "Schedule an appointment with a primary care doctor or pediatrician for blood tests (e.g. malaria, dengue, or bacterial infection screening if endemic)."
+      ],
+      "precautions": [
+        "Do not exceed the maximum daily dosage of paracetamol (4 grams in adults; weight-based in children)."
+      ],
+      "dos": [
+        "Do maintain a strict temperature and medication log.",
+        "Do ensure consistent fluid intake.",
+        "Do consult a physician for diagnostic screening."
+      ],
+      "donts": [
+        "Do NOT double up on different fever medications without professional guidance.",
+        "Do NOT force heavy solid meals if nauseous."
+      ],
+      "warningSigns": [
+        "Persistent vomiting preventing fluid retention.",
+        "Earache, painful urination, or persistent productive cough."
+      ],
+      "medicalRecommendation": "Consult a primary healthcare clinic or pediatrician for clinical diagnosis and targeted treatment."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - SEVERE HYPERPYREXIA / MENINGITIS SIGNS / SEIZURE",
+      "summary": "Fever in infant < 3 months, temperature > 39.5°C (> 103°F) with stiff neck, photophobia, non-blanching purple rash, convulsions, or delirium. Emergency medical care required.",
+      "steps": [
+        "SEEK IMMEDIATE EMERGENCY MEDICAL CARE (Call 112 / 911 or proceed to Emergency Department immediately).",
+        "IF SEIZING (Febrile seizure): Place patient on their side on a soft surface. Clear nearby hard objects. Do NOT restrain limbs and do NOT put anything in their mouth. Time the seizure.",
+        "Remove heavy clothing and use a lukewarm damp cloth on forehead and body to gently cool.",
+        "Check for glass test on rash: Press a clear glass firmly against purple spots; if spots do NOT fade under pressure, suspect meningococcal disease.",
+        "Do not attempt to administer oral medications while the patient is delirious, seizing, or vomiting profusely."
+      ],
+      "precautions": [
+        "Any fever ≥ 38.0°C (100.4°F) in an infant under 3 months is a medical emergency requiring hospital workup."
+      ],
+      "dos": [
+        "Do seek emergency hospital care immediately.",
+        "Do protect seizing patient from physical injury.",
+        "Do perform the glass test on any unexplained purple rash."
+      ],
+      "donts": [
+        "Do NOT put spoons, fingers, or objects into a seizing person's mouth.",
+        "Do NOT delay emergency transfer for home remedies.",
+        "Do NOT give oral medicines to a drowsy or seizing patient."
+      ],
+      "warningSigns": [
+        "Inability to bend chin down to chest (Stiff neck).",
+        "Purple or red petechial rash that does not fade under glass pressure.",
+        "Extreme lethargy, unresponsiveness, or high-pitched inconsolable crying in infants."
+      ],
+      "medicalRecommendation": "CRITICAL EMERGENCY: Immediate admission to Emergency Department / Pediatric ICU for sepsis and meningitis evaluation."
+    }
+  },
+  "cough": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Acute Mild Cough (Viral/Irritant)",
+      "summary": "Short-duration dry or mildly productive cough associated with a common cold or environmental irritant.",
+      "steps": [
+        "Stay hydrated: Drink warm water, warm herbal teas, or clear broth to thin mucus secretions.",
+        "Take 1-2 teaspoons of natural honey (for individuals over 1 year of age) to soothe throat irritation.",
+        "Use a cool-mist room humidifier or inhale steam from a warm shower for 10-15 minutes.",
+        "Elevate head with extra pillows while sleeping to prevent post-nasal drip from triggering night coughing.",
+        "Avoid exposure to cigarette smoke, fireplace fumes, and harsh aerosol cleaners."
+      ],
+      "precautions": [
+        "Never give honey to infants under 12 months old (risk of infant botulism)."
+      ],
+      "dos": [
+        "Do drink warm soothing liquids frequently.",
+        "Do use honey for children > 1 year and adults.",
+        "Do use steam inhalation to ease airways."
+      ],
+      "donts": [
+        "Do NOT give honey to infants under 1 year of age.",
+        "Do NOT smoke or remain in smoky environments.",
+        "Do NOT use over-the-counter cough suppressants for productive phlegm without doctor guidance."
+      ],
+      "warningSigns": [
+        "Cough continues past 2-3 weeks.",
+        "Mild wheezing develops upon exertion."
+      ],
+      "medicalRecommendation": "Manage with home hydration and steam. If symptoms persist beyond 2 weeks, consult a physician."
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Subacute / Chesty Productive Cough",
+      "summary": "Productive cough lasting > 1-2 weeks with thick discolored phlegm or moderate chest soreness. Clinical review advised.",
+      "steps": [
+        "Continue high fluid intake to help expectorate secretions.",
+        "Practice deep breathing and controlled coughing exercises.",
+        "Avoid cough suppressants that block mucus clearance; expectorants (like Guaifenesin) may be considered upon pharmacist advice.",
+        "Monitor temperature twice daily.",
+        "Schedule a clinic visit for chest auscultation (stethoscope exam) and possible chest X-ray to rule out bronchitis or mild pneumonia."
+      ],
+      "precautions": [
+        "Do not start leftover antibiotics without a doctor's prescription."
+      ],
+      "dos": [
+        "Do consult a physician for chest examination.",
+        "Do stay well hydrated to keep secretions loose.",
+        "Do monitor for fever spikes."
+      ],
+      "donts": [
+        "Do NOT self-medicate with unprescribed antibiotics.",
+        "Do NOT suppress a wet, productive cough that clears the lungs."
+      ],
+      "warningSigns": [
+        "Fever spikes > 38.5°C accompanied by chills.",
+        "Shortness of breath on mild walking."
+      ],
+      "medicalRecommendation": "Visit a primary care clinic for a physical chest exam and targeted prescription."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - HEMOPTYSIS / SEVERE PNEUMONIA / STRIDOR",
+      "summary": "Coughing up blood (hemoptysis), high fever with severe breathlessness, sharp pleuritic chest pain, or barking stridor with respiratory distress. Urgent emergency assessment required.",
+      "steps": [
+        "SEEK IMMEDIATE EMERGENCY CARE (Call 112 / 911 or go to Emergency Department).",
+        "Keep patient sitting upright leaning slightly forward to ease breathing and keep airway clear.",
+        "If coughing up blood, collect a sample in a tissue/container to show doctors, and keep patient calm.",
+        "Do NOT give cough suppressant medications.",
+        "Monitor oxygenation and consciousness closely."
+      ],
+      "precautions": [
+        "Coughing up even small amounts of bright red blood warrants immediate medical workup."
+      ],
+      "dos": [
+        "Do seek emergency medical care immediately.",
+        "Do keep the patient in an upright sitting position.",
+        "Do note the color, amount, and frequency of coughed-up blood."
+      ],
+      "donts": [
+        "Do NOT lie down flat (blood or secretions can aspirate into healthy lung areas).",
+        "Do NOT take over-the-counter cough syrups.",
+        "Do NOT exert physically."
+      ],
+      "warningSigns": [
+        "Coughing up teaspoons or cups of bright red blood.",
+        "Blue lips or fingernails.",
+        "Confusion, severe lethargy, or rapid shallow breathing > 30 breaths/min."
+      ],
+      "medicalRecommendation": "EMERGENCY: Immediate hospital evaluation for pulmonary embolism, severe pneumonia, or respiratory failure."
+    }
+  },
+  "cold": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Common Upper Respiratory Cold",
+      "summary": "Typical viral coryza with sneezing, clear runny nose, and mild throat scratchiness. Resolves with supportive self-care in 7-10 days.",
+      "steps": [
+        "Get plenty of rest and sleep to support immune function.",
+        "Hydrate frequently with water, herbal teas, and warm soups.",
+        "Use sterile saline nasal spray or drops to loosen nasal congestion naturally.",
+        "Gargle with warm salt water (1/2 tsp salt in 1 cup warm water) 3-4 times a day to relieve throat scratchiness.",
+        "Use a cool-mist room humidifier to keep airway membranes moist."
+      ],
+      "precautions": [
+        "Do not use medicated nasal decongestant sprays (like oxymetazoline) for more than 3 consecutive days to avoid rebound congestion (rhinitis medicamentosa)."
+      ],
+      "dos": [
+        "Do drink plenty of warm fluids.",
+        "Do use saline nasal sprays and warm salt water gargles.",
+        "Do practice good hand hygiene and catch sneezes in elbows."
+      ],
+      "donts": [
+        "Do NOT take antibiotics for a common viral cold (they do not kill viruses).",
+        "Do NOT use decongestant sprays for > 3 days.",
+        "Do NOT go to work or school during peak fever/sneezing days."
+      ],
+      "warningSigns": [
+        "Cold symptoms persist beyond 10-14 days without improvement.",
+        "Ear pain or sinus pressure becomes severe."
+      ],
+      "medicalRecommendation": "Self-manage with rest and homecare. Consult a clinic if unimproved after 10 days."
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Secondary Bacterial Sinusitis / Protracted Flu",
+      "summary": "Severe facial sinus pain, purulent nasal discharge > 10 days, or worsening fever after initial improvement ('double sickening').",
+      "steps": [
+        "Apply warm compresses over forehead, cheeks, and eyes to relieve sinus pressure.",
+        "Continue saline nasal irrigations (Neti pot using sterile/distilled water only).",
+        "Take over-the-counter analgesic/anti-inflammatory medications as directed for facial pain.",
+        "Stay rested and well-hydrated.",
+        "Consult a physician or ENT specialist for evaluation of acute bacterial rhinosinusitis."
+      ],
+      "precautions": [
+        "Always use distilled, sterile, or boiled water for nasal irrigation (never unboiled tap water)."
+      ],
+      "dos": [
+        "Do use warm facial compresses.",
+        "Do consult a physician for sinus examination.",
+        "Do rest adequately."
+      ],
+      "donts": [
+        "Do NOT use unboiled tap water in nasal irrigation devices.",
+        "Do NOT fly on airplanes during acute severe sinus blockage if possible (risk of barotrauma)."
+      ],
+      "warningSigns": [
+        "Swelling or redness around the eyes/eyelids.",
+        "Severe frontal headache with high fever."
+      ],
+      "medicalRecommendation": "Schedule an outpatient visit at a primary care clinic for clinical examination."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - SEVERE COMPLICATIONS / PERITONSILLAR ABSCESS",
+      "summary": "Severe sore throat with inability to swallow saliva (drooling), muffled 'hot potato' voice, severe breathing difficulty, or periorbital cellulitis. Immediate emergency care required.",
+      "steps": [
+        "SEEK IMMEDIATE EMERGENCY MEDICAL CARE (112 / 911 or Hospital Emergency Department).",
+        "Sit upright and do NOT force the patient to lie down.",
+        "Allow the patient to spit secretions into a cup if swallowing is too painful.",
+        "Do not force food or oral fluids.",
+        "Monitor airway closely until medical team arrives."
+      ],
+      "precautions": [
+        "Inability to swallow saliva indicates severe upper airway compromise (e.g. Epiglottitis or Peritonsillar Abscess)."
+      ],
+      "dos": [
+        "Do seek emergency care immediately.",
+        "Do keep the patient sitting upright.",
+        "Do monitor breathing continuously."
+      ],
+      "donts": [
+        "Do NOT attempt to examine the throat with a tongue depressor or spoon at home (can trigger fatal laryngospasm).",
+        "Do NOT force oral medications or drinks."
+      ],
+      "warningSigns": [
+        "Drooling / inability to swallow saliva.",
+        "Muffled voice, difficulty opening mouth (trismus).",
+        "High fever with confusion or neck swelling."
+      ],
+      "medicalRecommendation": "EMERGENCY: Immediate evaluation by Emergency Physician / ENT specialist for airway protection and intravenous treatment."
+    }
+  },
+  "headache": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Tension Headache / Mild Eyestrain",
+      "summary": "Mild to moderate dull, aching headache across forehead or back of head related to stress, dehydration, lack of sleep, or screen strain.",
+      "steps": [
+        "Rest in a quiet, dimly lit, well-ventilated room with eyes closed.",
+        "Drink 1-2 large glasses of water to rehydrate.",
+        "Apply a cold damp washcloth or ice pack wrapped in a cloth across forehead and temples (or a warm heating pad to back of neck for muscle tension).",
+        "Gently massage tight neck, temple, and shoulder muscles.",
+        "Take a standard dose of over-the-counter pain reliever (paracetamol or ibuprofen) if needed."
+      ],
+      "precautions": [
+        "Do not take pain medication more than 2-3 days per week to prevent medication-overuse (rebound) headaches."
+      ],
+      "dos": [
+        "Do rest in a dark, quiet room.",
+        "Do hydrate with water.",
+        "Do take breaks from digital screens."
+      ],
+      "donts": [
+        "Do NOT consume excessive caffeine or energy drinks.",
+        "Do NOT stare at bright screens or bright sunlight.",
+        "Do NOT overuse daily pain killers."
+      ],
+      "warningSigns": [
+        "Headache changes in character or becomes progressively worse over days.",
+        "Pain awakens you from sleep."
+      ],
+      "medicalRecommendation": "Home care and rest are appropriate. Consult a doctor if headaches occur more than twice a week."
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Migraine / Recurrent Severe Headache",
+      "summary": "Throbbing unilateral headache with nausea, light/sound sensitivity, or typical visual aura. Requires migraine abortive therapy.",
+      "steps": [
+        "Retreat immediately to a pitch-dark, silent room and lie down.",
+        "Take prescribed migraine abortive medication (e.g. Triptans) or combination analgesic at the earliest sign of attack onset.",
+        "Place an ice pack over forehead or back of head.",
+        "Sip cold water slowly; take an anti-nausea remedy if prescribed.",
+        "Try to sleep, which often naturally terminates a migraine cycle.",
+        "Follow up with a neurologist or primary physician for migraine prevention strategy."
+      ],
+      "precautions": [
+        "Take migraine medications early in the attack for maximum efficacy."
+      ],
+      "dos": [
+        "Do lie down in a dark, silent room.",
+        "Do take prescribed abortive medications promptly.",
+        "Do keep a headache trigger diary."
+      ],
+      "donts": [
+        "Do NOT expose to bright lights, loud noises, or strong scents.",
+        "Do NOT drive during a migraine with visual aura."
+      ],
+      "warningSigns": [
+        "Migraine attack lasts > 72 hours (Status Migrainosus).",
+        "Aura symptoms last longer than 60 minutes or involve true motor weakness."
+      ],
+      "medicalRecommendation": "Consult a physician or neurologist for personalized migraine management and prescription abortives."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - THUNDERCLAP / STROKE / MENINGITIS / INTRACRANIAL BLEED",
+      "summary": "Instantaneous 'worst headache of life' (thunderclap), new neurological deficits (FAST signs: face droop, arm weakness, slurred speech), post-head trauma headache, or stiff neck with fever. Critical emergency.",
+      "steps": [
+        "CALL EMERGENCY SERVICES (112 / 911) IMMEDIATELY.",
+        "Note the exact time symptoms started (crucial for stroke thrombolysis window).",
+        "Keep the patient lying flat with head slightly elevated (30 degrees).",
+        "Do NOT give aspirin or blood thinners (if bleeding in brain, aspirin worsens hemorrhage).",
+        "If patient vomits or becomes drowsy, place in the recovery position on their side to prevent choking.",
+        "Monitor breathing and responsiveness continuously until EMS arrives."
+      ],
+      "precautions": [
+        "Every minute counts in acute stroke and subarachnoid hemorrhage (Time is Brain)."
+      ],
+      "dos": [
+        "Do call emergency services immediately.",
+        "Do note the exact onset time.",
+        "Do keep the patient calm and resting."
+      ],
+      "donts": [
+        "Do NOT give Aspirin or NSAIDs (contraindicated until brain bleed is ruled out by CT scan).",
+        "Do NOT let the patient drive themselves to the hospital.",
+        "Do NOT give food or drinks."
+      ],
+      "warningSigns": [
+        "Sudden explosive peak within seconds ('Thunderclap').",
+        "Facial drooping, arm drift, slurred speech (FAST signs).",
+        "Sudden loss of vision, stiff neck with fever, or sudden confusion."
+      ],
+      "medicalRecommendation": "CRITICAL EMERGENCY: Call 112 / 911 immediately. Emergency CT Brain scan and Stroke / Neurosurgical evaluation required."
+    }
+  },
+  "minor-injuries": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Clean Superficial Scrape / Minor Cut",
+      "summary": "Shallow epidermal graze or small clean cut. Very low infection risk; heals quickly with basic hygiene.",
+      "steps": [
+        "Wash hands thoroughly with soap and warm water.",
+        "Rinse the scrape gently under cool or lukewarm running tap water for 2-3 minutes to remove surface dirt.",
+        "Pat the surrounding skin dry with a clean cloth.",
+        "Apply a thin layer of petroleum jelly or antiseptic ointment to keep wound bed moist.",
+        "Apply a sterile adhesive bandage or leave open to air if in a protected non-friction area.",
+        "Change bandage daily and monitor healing."
+      ],
+      "precautions": [
+        "Do not scrub raw wounds vigorously with abrasive sponges."
+      ],
+      "dos": [
+        "Do wash with plain clean running water.",
+        "Do keep moist with petroleum jelly.",
+        "Do cover with a clean bandage."
+      ],
+      "donts": [
+        "Do NOT apply harsh alcohol, pure hydrogen peroxide, or iodine directly onto open raw tissue.",
+        "Do NOT leave dirty bandages on."
+      ],
+      "warningSigns": [
+        "Wound becomes warm, swollen, or develops yellow crust/pus after 2-3 days."
+      ],
+      "medicalRecommendation": "Manage at home with routine dressing. Visit a clinic if infection develops."
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Dirty / Puncture Wound / Tetanus Review",
+      "summary": "Wound containing embedded soil, rust, grit, or caused by an animal/human bite, or last tetanus booster > 5-10 years ago.",
+      "steps": [
+        "Wash the wound thoroughly under warm running tap water with mild soap for 5 full minutes.",
+        "Gently remove loose surface dirt with a clean cloth. Do NOT dig into deep puncture tracts with needles.",
+        "Apply an antiseptic dressing and bandage securely.",
+        "Elevate the injured area.",
+        "Visit a medical clinic within 24-48 hours for clinical irrigation, tetanus booster evaluation, and prophylactic antibiotic consideration (especially for animal/human bites)."
+      ],
+      "precautions": [
+        "Animal and human bites have extremely high rates of severe bacterial infection and almost always require prescription antibiotics."
+      ],
+      "dos": [
+        "Do wash thoroughly under running water for 5 minutes.",
+        "Do check tetanus vaccination history.",
+        "Do visit a clinic within 24 hours for puncture and bite wounds."
+      ],
+      "donts": [
+        "Do NOT seal dirty deep puncture wounds tightly with butterfly tape (traps anaerobic bacteria like Clostridium tetani).",
+        "Do NOT ignore animal bites."
+      ],
+      "warningSigns": [
+        "Throbbing pain, red streaks, fever, or pus drainage."
+      ],
+      "medicalRecommendation": "Consult a primary healthcare clinic within 24 hours for professional cleaning and a tetanus booster."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - ACTIVE SPREADING INFECTION / CELLULITIS / SEPSIS",
+      "summary": "Wound with rapidly spreading red streaks (lymphangitis), intense throbbing heat, foul pus discharge, high fever, or systemic chills. Emergency clinical treatment required.",
+      "steps": [
+        "SEEK URGENT MEDICAL CARE at an Emergency Department or Urgent Care clinic immediately.",
+        "Mark the outer boundary of the redness on the skin with a pen to track rapid spread.",
+        "Keep the infected limb elevated above the level of the heart to reduce throbbing and edema.",
+        "Apply a warm, moist, clean compress over the area for comfort while traveling to the clinic.",
+        "Do NOT attempt to squeeze, pop, or lance infected boils or pus pockets at home."
+      ],
+      "precautions": [
+        "Spreading cellulitis can rapidly progress to blood poisoning (sepsis) if left untreated with intravenous antibiotics."
+      ],
+      "dos": [
+        "Do seek emergency medical attention.",
+        "Do mark redness borders with a pen.",
+        "Do elevate the limb."
+      ],
+      "donts": [
+        "Do NOT squeeze, cut, or squeeze pus out at home (spreads bacteria deeper into bloodstream).",
+        "Do NOT delay seeking prescription antibiotic treatment."
+      ],
+      "warningSigns": [
+        "Red streaks traveling up limb towards heart.",
+        "High fever > 38.5°C with shaking chills (rigors).",
+        "Dizziness, confusion, or rapid heart rate."
+      ],
+      "medicalRecommendation": "EMERGENCY: Immediate medical evaluation for intravenous antibiotic therapy and wound debridement."
+    }
+  },
+  "stomach": {
+    "low": {
+      "riskLevel": "LOW",
+      "badgeText": "Low Risk - Mild Indigestion / Gas / Acidity",
+      "summary": "Mild upper abdominal fullness, heartburn, or transient crampiness relieved by burping or passing flatus.",
+      "steps": [
+        "Rest in a comfortable upright or semi-reclined position (avoid lying flat immediately after meals).",
+        "Sip warm water, peppermint tea, ginger tea, or clear broth slowly.",
+        "Avoid eating large, greasy, spicy, or highly acidic meals.",
+        "An over-the-counter antacid (like calcium carbonate) may be taken for heartburn/acidity relief.",
+        "Apply a gentle warm water bottle or heating pad on the abdomen for 15 minutes to relax cramped muscles."
+      ],
+      "precautions": [
+        "Do not lie flat for at least 2-3 hours after eating to prevent acid reflux."
+      ],
+      "dos": [
+        "Do sip warm water or ginger tea.",
+        "Do remain seated upright.",
+        "Do use gentle warmth on the abdomen."
+      ],
+      "donts": [
+        "Do NOT lie flat immediately after eating.",
+        "Do NOT consume alcohol, coffee, carbonated sodas, or heavy fried foods.",
+        "Do NOT take NSAID painkillers (like ibuprofen) which irritate the stomach lining."
+      ],
+      "warningSigns": [
+        "Pain becomes severe or concentrates in one specific spot.",
+        "Vomiting prevents fluid intake."
+      ],
+      "medicalRecommendation": "Supportive home care. If symptoms persist for more than 48 hours, consult a physician."
+    },
+    "medium": {
+      "riskLevel": "MEDIUM",
+      "badgeText": "Medium Risk - Gastroenteritis / Persistent Diarrhea",
+      "summary": "Cramping abdominal pain with diarrhea, nausea, or low fever lasting 1-2 days. High priority on preventing dehydration.",
+      "steps": [
+        "Start Oral Rehydration Solution (ORS) immediately: Drink small sips (100-200 ml) after every loose bowel movement.",
+        "Follow the BRAT diet (Bananas, Rice, Applesauce, Toast) once vomiting subsides.",
+        "Avoid dairy products, caffeine, high-sugar juices, and fatty foods for 3-5 days.",
+        "Wash hands frequently with soap and water to prevent spread to household members.",
+        "Schedule an outpatient clinic visit if diarrhea or cramping lasts beyond 48-72 hours."
+      ],
+      "precautions": [
+        "Do not take anti-diarrheal medications (like loperamide) if you have bloody stools or high fever without doctor approval."
+      ],
+      "dos": [
+        "Do drink ORS solution continuously in small frequent sips.",
+        "Do eat bland foods (BRAT diet) when ready.",
+        "Do maintain rigorous hand hygiene."
+      ],
+      "donts": [
+        "Do NOT consume milk, cheese, or high-sugar sodas.",
+        "Do NOT use anti-motility drugs for bloody diarrhea.",
+        "Do NOT take aspirin or ibuprofen on an upset stomach."
+      ],
+      "warningSigns": [
+        "Signs of dehydration: extreme thirst, no urination for > 8 hours, sunken eyes.",
+        "Blood or mucus in stool."
+      ],
+      "medicalRecommendation": "Consult a primary healthcare clinic if symptoms do not improve within 48 hours or if dehydration signs appear."
+    },
+    "high": {
+      "riskLevel": "HIGH",
+      "badgeText": "HIGH RISK - ACUTE ABDOMEN / APPENDICITIS / GI BLEEDING / ECTOPIC",
+      "summary": "Severe sharp pain in right lower abdomen (RLQ), rigid 'board-like' belly, vomiting blood/black stools, or severe abdominal pain in pregnancy. Surgical emergency.",
+      "steps": [
+        "CALL EMERGENCY SERVICES (112 / 911) or proceed immediately to the nearest Emergency Department.",
+        "Keep the patient lying comfortably with knees bent towards chest to relieve abdominal muscle tension.",
+        "Do NOT give anything to eat or drink (NPO status is essential in case of immediate emergency surgery).",
+        "Do NOT apply direct hot water bottles to suspected appendicitis (heat can accelerate appendix perforation).",
+        "Do NOT administer laxatives, pain killers, or enemas before surgical evaluation."
+      ],
+      "precautions": [
+        "Never give laxatives or heating pads to unexplained severe sharp stomach pain."
+      ],
+      "dos": [
+        "Do go to the Emergency Room immediately.",
+        "Do keep the patient resting with knees drawn up.",
+        "Do keep patient fasting (no food or water) for surgical safety."
+      ],
+      "donts": [
+        "Do NOT give food, water, or oral pain medications.",
+        "Do NOT apply heat pads to localized right-lower abdominal pain.",
+        "Do NOT give laxatives or enemas."
+      ],
+      "warningSigns": [
+        "Severe pain focused in Right Lower Quadrant (RLQ) with rebound tenderness.",
+        "Abdomen is hard, rigid, and excruciatingly tender to light touch.",
+        "Vomiting coffee-ground material or passing black tarry stools.",
+        "Severe lower pelvic pain with missed menstrual period (suspected ruptured ectopic pregnancy)."
+      ],
+      "medicalRecommendation": "CRITICAL EMERGENCY: Call 112 / 911 immediately. Immediate emergency surgical and gastroenterology evaluation required."
+    }
+  }
+}
