@@ -248,3 +248,5 @@ npm test
 
 ## 📄 License
 MIT License. Created for public emergency health awareness and education.
+Project status: Development completed; deployment improvements pending.
+
